@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Fisch Macro</string>
+    <string name="service_description">Runs user-configured repeated taps when you press Start.</string>
+</resources>
